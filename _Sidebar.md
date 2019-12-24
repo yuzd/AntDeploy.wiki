@@ -1,5 +1,5 @@
 # AntDeploy介绍
-* [Home][https://github.com/myproject/wiki/Home]
+* [Home](https://github.com/myproject/wiki/Home)
 * [visualStudio客户端][https://github.com/myproject/wiki/Home]
 * [windows客户端][https://github.com/myproject/wiki/Home]
 * [mac客户端][https://github.com/myproject/wiki/Home]
