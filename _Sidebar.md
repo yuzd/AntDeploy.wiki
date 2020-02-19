@@ -1,5 +1,5 @@
 # AntDeploy介绍
-* [快速了解AntDeploy](https://github.com/myproject/wiki/Home)
+* [快速了解AntDeploy](https://github.com/yuzd/AntDeploy/wiki)
 * [visualStudio客户端](https://github.com/myproject/wiki/Home)
 * [windows客户端](https://github.com/myproject/wiki/Home)
 * [mac客户端](https://github.com/myproject/wiki/Home)
