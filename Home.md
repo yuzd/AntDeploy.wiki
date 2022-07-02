@@ -1,4 +1,4 @@
-## 一般我们在公司里面用接续自动化快速部署难题
+## 一般我们在公司里面用cicd来实现部署自动化
 - Jenkins
 - Devops系统(比如Azuredevops,gitlab)
 
