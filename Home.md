@@ -26,4 +26,9 @@
 - 可以实现机器人对话式部署，好玩又炫酷
 
 
-
+### 功能列表
+- 一键发布到iis（包括netframework和netcore）
+- 一键发布到windowsservice（包括netframework和netcore）
+- 一键发布到linuxservice（仅仅支持netcore）
+- 一键docker部署（仅仅支持netcore）
+- 一键制作docker镜像（仅仅支持netcore）
